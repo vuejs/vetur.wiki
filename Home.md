@@ -1,1 +1,1 @@
-Welcome to the vetur wiki!
+Welcome to Vetur wiki!
