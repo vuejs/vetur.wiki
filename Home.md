@@ -1,6 +1,6 @@
 ### Contribution Guide
 
-Contribution is welcome! Thank you in advance 🙏 
+Contribution is welcome! Thank you in advance 👏  
 
 There are many ways you could help Vetur's development:
 
