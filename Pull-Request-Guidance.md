@@ -31,6 +31,11 @@ For other cases, add a fixture file and then edit the corresponding tests. For e
 
 Update `CHANGELOG.md` with a new line that describes your changes.
 
+**Only describe user-facing changes**. For example, new feature and bug fixes. Below are changes that shouldn't include changelog entries:
+
+- Documentation / typo fixes
+- CI improvements
+
 This line should look like `🙌 <Description of changes>. Thanks to contribution from <User>. <#issue-number>.`, for example:
 - `🙌 Listen to JSON file changes for TypeScript resolveJsonModule support. Thanks to contribution from [@yoyo930021](https://github.com/yoyo930021). #2095.`
 - `🙌 Follow user's config while resolving autoImport path. Thanks to contribution from [@hikerpig](https://github.com/hikerpig). #1177 and #1753.`
