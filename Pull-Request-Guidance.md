@@ -1,7 +1,7 @@
 When you send a PR, please follow this guidance:
 
 - Include integration test if applicable
-- Include a changelog entry
+- Include a changelog entry for user-facing changes
 - Make CI green
 
 ## Integration Test
@@ -31,7 +31,7 @@ For other cases, add a fixture file and then edit the corresponding tests. For e
 
 Update `CHANGELOG.md` with a new line that describes your changes.
 
-**Only describe user-facing changes**. For example, new feature and bug fixes. Below are changes that shouldn't include changelog entries:
+**Only describe user-facing changes**. For example, new features and bug fixes. Below are changes that shouldn't include changelog entries:
 
 - Documentation / typo fixes
 - CI improvements
