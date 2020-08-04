@@ -15,14 +15,14 @@ First, see if the issue:
 - Is a bug 👉 `bug`.
 - Is a feature-request 👉 `feature-request`.
 
-Then, mark it with:
+Then, associate it with correct feature:
 
-- [Language Configuration](https://code.visualstudio.com/api/language-extensions/language-configuration-guide): `language-config`.
 - [Programmatic Language Features](https://code.visualstudio.com/api/language-extensions/programmatic-language-features): `lsp/*`.
 - Integration Issues: `integ/*`. Vetur integrates with a lot of other libraries, such as emmet, prettier and TypeScript. Use this label if the issue is caused by Vetur's usage of the library, for example, not passing the right prettier config or not having a features available in TS files.
 - Partially supported languages: `lang/stylus`, `lang/pug` and `lang/sass`. We might offer programmatic language features for them one day (we do for `stylus`), but we don't have enough bandwidth to implement language features for those languages from scratch.
 - One of those special areas, if it applies:
   - [`grammar`](https://vuejs.github.io/vetur/highlighting.html), aka "syntax highlighting"
+  - [`language-config`](https://code.visualstudio.com/api/language-extensions/language-configuration-guide): comment toggling, autoclosing, autosurrounding, indentation rules
   - [`snippet`](https://vuejs.github.io/vetur/snippet.html)
   - [`component-data`](https://vuejs.github.io/vetur/framework.html), aka "framework support"
   - [`template-interpolation`](https://vuejs.github.io/vetur/interpolation.html)
