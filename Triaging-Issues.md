@@ -47,4 +47,4 @@ Managing issues might feel like boring, unimportant work. However, it's a great 
 
 Through issues, you become familiar with Vetur's features and bugs. Sometimes the process of helping another person identify and isolate a bug will even lead you to a code fix.
 
-Thank you for helping out 👏
+Thank you for helping out & glad to have you on board 🚢 
