@@ -6,8 +6,8 @@ If after reading this page you feel like helping out, please respond in https://
 
 First, see if the issue:
 
-- Is missing information 👉 `need-more-info`.
-- Has no [repro case](https://github.com/vuejs/vetur/blob/master/.github/NO_REPRO_CASE.md) 👉 `no-repro-case`. If there is demonstrated effort in providing information, keep it open for a few days. If author shows no effort (for example, just include a screenshot and a complaint), then close it right away.
+- Is missing information 👉 `need-more-info` and **ask for needed information**.
+- Has no [repro case](https://github.com/vuejs/vetur/blob/master/.github/NO_REPRO_CASE.md) 👉 `no-repro-case` and **ask for a repro case**. If there is demonstrated effort in providing information, keep it open for a few days. If author shows no effort (for example, just include a screenshot and a complaint), then close it right away.
 - Is a duplicate 👉 `duplicate`.
 - Is caused by upstream library 👉 `upstream`. Link the upstream issue and **keep the issue open** until the fix is available upstream and pulled in.
 - Is a question about usage 👉 `question`. Point to [GitHub discussions](https://github.com/vuejs/vetur/discussions).
@@ -27,7 +27,7 @@ Then, associate it with correct feature:
   - [`component-data`](https://vuejs.github.io/vetur/framework.html), aka "framework support"
   - [`template-interpolation`](https://vuejs.github.io/vetur/interpolation.html)
   - [`vti`](https://vuejs.github.io/vetur/vti.html)
-  - `perf`: Ask for [performance profile](https://github.com/vuejs/vetur/blob/master/.github/PERF_ISSUE.md) as well.
+  - `perf`: **Ask for [performance profile](https://github.com/vuejs/vetur/blob/master/.github/PERF_ISSUE.md)** as well.
   - `jsx`: Vue's [JSX/TSX](https://vuejs.org/v2/guide/render-function.html) support. Vetur doesn't control language features in JS/TS files, so we can't easily change the editing experience for JSX/TSX. Keep these issues open though.
   - `docs`
   - `windows`: Windows specific issues (usually caused by path handling)
@@ -43,7 +43,7 @@ Then, associate it with correct feature:
 
 ## A few words
 
-Managing issues might feel like boring, unimportant work. However, is is a great first step to getting involved with the project.
+Managing issues might feel like boring, unimportant work. However, it's a great first step to getting involved with the project.
 
 Through issues, you become familiar with Vetur's features and bugs. Sometimes the process of helping another person identify and isolate a bug will even lead you to a code fix.
 
