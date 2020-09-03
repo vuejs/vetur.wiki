@@ -29,7 +29,7 @@ For other cases, add a fixture file and then edit the corresponding tests. For e
 
 ## Changelog
 
-Update `CHANGELOG.md` with a new line that describes your changes.
+In `CHANGELOG.md`, at the end of the section for the upcoming release, add a new line that describes your changes.
 
 **Only describe user-facing changes**. For example, new features and bug fixes. Below are changes that shouldn't include changelog entries:
 
