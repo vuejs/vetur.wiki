@@ -8,7 +8,7 @@ First, see if the issue:
 
 - Is missing information 👉 `need-more-info` and **ask for needed information**.
 - Has no [repro case](https://github.com/vuejs/vetur/blob/master/.github/NO_REPRO_CASE.md) 👉 `no-repro-case` and **ask for a repro case**. If there is demonstrated effort in providing information, keep it open for a few days. If author shows no effort (for example, just include a screenshot and a complaint), then close it right away.
-- Is a duplicate 👉 `duplicate`.
+- Is a duplicate 👉 `duplicate`. Remove all other labels and refer to original issue in comment.
 - Is caused by upstream library 👉 `upstream`. Link the upstream issue and **keep the issue open** until the fix is available upstream and pulled in.
 - Is a question about usage 👉 `question`. Point to [GitHub discussions](https://github.com/vuejs/vetur/discussions).
 - Is out of the scope of Vetur 👉 `invalid`.
