@@ -14,6 +14,7 @@ First, see if the issue:
 - Is out of the scope of Vetur 👉 `invalid`.
 - Is a bug 👉 `bug`.
 - Is a feature-request 👉 `feature-request`.
+- It is suitable for first time contributors to help 👉 `good first issue`.
 
 Then, associate it with correct feature:
 
