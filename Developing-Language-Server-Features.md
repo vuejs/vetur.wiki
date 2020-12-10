@@ -47,3 +47,11 @@ Two ways of using it:
 
 1. `yarn global add vls` and point the setting to `yarn global dir` + `node_modules/vls`
 2. Clone this repo, build it and point it to the ABSOLUTE path of `/server`
+
+### Full error stack
+```bash
+git checkout v0.xx.xx
+yarn && yarn compile
+# https://github.com/mifi/stacktracify
+npx stacktracify server/dist/vls.js.map
+```
